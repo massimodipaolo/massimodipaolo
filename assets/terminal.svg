@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678.4 644" width="678.4" height="644" role="img" aria-label="Terminal session. $ whoami: massimodipaolo. $ fastfetch: Name Massimo Di Paolo, Role Developer @ Websolute, Location Pesaro, Italy, Languages TypeScript, C#, Python, Uptime on GitHub since 2016, Fuel espresso. $ ls ~/interests: ai-engineering/ inference/ devops/ devsecops/. $ tail -n 4 ~/.bash_history: git commit -m &quot;fix the fix&quot; docker compose up -d ollama run mistral &quot;is this AI or just a bunch of if statements?&quot; git commit -m &quot;fix the fix, final&quot;. $ jobs: [1]-  Running                 ./websolute.sh &amp; [2]+  Running                 ./side-projects.sh &amp;. $ exit: There are running jobs." font-family="ui-monospace,'Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" shape-rendering="geometricPrecision">
+<style>@keyframes b{50%{opacity:0}}.cursor{animation:b 1.1s steps(1) infinite}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<rect width="678.4" height="644" rx="10" fill="#0C0C0C"/>
+<path fill="#1F1F1F" d="M0 34V10a10 10 0 0 1 10-10H668.4a10 10 0 0 1 10 10V34z"/>
+<circle cx="20" cy="17" r="6" fill="#FF5F57"/><circle cx="40" cy="17" r="6" fill="#FEBC2E"/><circle cx="60" cy="17" r="6" fill="#28C840"/>
+<text x="339.2" y="22" text-anchor="middle" font-size="12.5" fill="#CCCCCC" opacity=".7">bash: ~</text>
+<path fill="#C386F1" d="M28.9 46a10 10 0 0 0 0 20z"/>
+<path fill="#FFFB38" d="M196.4 46H272l8.4 10-8.4 10H196.4z"/>
+<text x="213.2" y="61" fill="#193549" textLength="50.4" lengthAdjust="spacingAndGlyphs">main ≡</text>
+<path fill="#FF479C" d="M162.8 46H196.4l8.4 10-8.4 10H162.8z"/>
+<text x="179.6" y="61" fill="#FFFFFF" textLength="8.4" lengthAdjust="spacingAndGlyphs">~</text>
+<path fill="#C386F1" d="M28.4 46H162.8l8.4 10-8.4 10H28.4z"/>
+<text x="36.8" y="61" fill="#FFFFFF" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<text x="288.8" y="61" fill="#CCCCCC" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs">whoami</text>
+<text x="20" y="84" fill="#CCCCCC" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<path fill="#C386F1" d="M28.9 101a10 10 0 0 0 0 20z"/>
+<path fill="#FFFB38" d="M196.4 101H272l8.4 10-8.4 10H196.4z"/>
+<text x="213.2" y="116" fill="#193549" textLength="50.4" lengthAdjust="spacingAndGlyphs">main ≡</text>
+<path fill="#FF479C" d="M162.8 101H196.4l8.4 10-8.4 10H162.8z"/>
+<text x="179.6" y="116" fill="#FFFFFF" textLength="8.4" lengthAdjust="spacingAndGlyphs">~</text>
+<path fill="#C386F1" d="M28.4 101H162.8l8.4 10-8.4 10H28.4z"/>
+<text x="36.8" y="116" fill="#FFFFFF" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<text x="288.8" y="116" fill="#CCCCCC" font-weight="700" textLength="75.6" lengthAdjust="spacingAndGlyphs">fastfetch</text>
+<g transform="translate(20 128) scale(1.35)"><rect width="120" height="120" rx="26" fill="#FFC83D"/>
+<g transform="translate(60 60) scale(.8) translate(-60 -61)">
+<path fill="#E8501A" d="M34 102h20v10H34zM66 102h20v10H66z"/>
+<path fill="#17191C" d="M20 104V50a40 40 0 0 1 80 0v54z"/>
+<path fill="#FFF" d="M32 95V52a15 15 0 0 1 28-7 15 15 0 0 1 28 7v43z"/>
+<circle cx="46" cy="52" r="5" fill="#17191C"/><circle cx="74" cy="52" r="5" fill="#17191C"/>
+<path fill="none" stroke="#E8501A" stroke-width="8" stroke-linecap="square" d="M50 65l11 9-11 9"/>
+<path fill="#17191C" d="M66 80h14v7H66z"/>
+</g></g>
+<text x="213.2" y="139" fill="#C386F1" font-weight="700" textLength="176.4" lengthAdjust="spacingAndGlyphs">massimodipaolo@github</text>
+<text x="213.2" y="160" fill="#CCCCCC" textLength="176.4" lengthAdjust="spacingAndGlyphs">---------------------</text>
+<text x="213.2" y="181" fill="#C386F1" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">Name</text>
+<text x="305.6" y="181" fill="#CCCCCC" textLength="134.4" lengthAdjust="spacingAndGlyphs">Massimo Di Paolo</text>
+<text x="213.2" y="202" fill="#C386F1" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">Role</text>
+<text x="305.6" y="202" fill="#CCCCCC" textLength="176.4" lengthAdjust="spacingAndGlyphs">Developer @ Websolute</text>
+<text x="213.2" y="223" fill="#C386F1" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">Location</text>
+<text x="305.6" y="223" fill="#CCCCCC" textLength="109.2" lengthAdjust="spacingAndGlyphs">Pesaro, Italy</text>
+<text x="213.2" y="244" fill="#C386F1" font-weight="700" textLength="75.6" lengthAdjust="spacingAndGlyphs">Languages</text>
+<text x="305.6" y="244" fill="#CCCCCC" textLength="184.8" lengthAdjust="spacingAndGlyphs">TypeScript, C#, Python</text>
+<text x="213.2" y="265" fill="#C386F1" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs">Uptime</text>
+<text x="305.6" y="265" fill="#CCCCCC" textLength="168" lengthAdjust="spacingAndGlyphs">on GitHub since 2016</text>
+<text x="213.2" y="286" fill="#C386F1" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">Fuel</text>
+<text x="305.6" y="286" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">espresso</text>
+<path fill="#C386F1" d="M28.9 303a10 10 0 0 0 0 20z"/>
+<path fill="#FFFB38" d="M196.4 303H272l8.4 10-8.4 10H196.4z"/>
+<text x="213.2" y="318" fill="#193549" textLength="50.4" lengthAdjust="spacingAndGlyphs">main ≡</text>
+<path fill="#FF479C" d="M162.8 303H196.4l8.4 10-8.4 10H162.8z"/>
+<text x="179.6" y="318" fill="#FFFFFF" textLength="8.4" lengthAdjust="spacingAndGlyphs">~</text>
+<path fill="#C386F1" d="M28.4 303H162.8l8.4 10-8.4 10H28.4z"/>
+<text x="36.8" y="318" fill="#FFFFFF" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<text x="288.8" y="318" fill="#CCCCCC" font-weight="700" textLength="117.6" lengthAdjust="spacingAndGlyphs">ls ~/interests</text>
+<text x="20" y="341" fill="#61D6D6" font-weight="700" textLength="126" lengthAdjust="spacingAndGlyphs">ai-engineering/</text>
+<text x="162.8" y="341" fill="#61D6D6" font-weight="700" textLength="84" lengthAdjust="spacingAndGlyphs">inference/</text>
+<text x="263.6" y="341" fill="#61D6D6" font-weight="700" textLength="58.8" lengthAdjust="spacingAndGlyphs">devops/</text>
+<text x="339.2" y="341" fill="#61D6D6" font-weight="700" textLength="84" lengthAdjust="spacingAndGlyphs">devsecops/</text>
+<path fill="#C386F1" d="M28.9 358a10 10 0 0 0 0 20z"/>
+<path fill="#FFFB38" d="M196.4 358H272l8.4 10-8.4 10H196.4z"/>
+<text x="213.2" y="373" fill="#193549" textLength="50.4" lengthAdjust="spacingAndGlyphs">main ≡</text>
+<path fill="#FF479C" d="M162.8 358H196.4l8.4 10-8.4 10H162.8z"/>
+<text x="179.6" y="373" fill="#FFFFFF" textLength="8.4" lengthAdjust="spacingAndGlyphs">~</text>
+<path fill="#C386F1" d="M28.4 358H162.8l8.4 10-8.4 10H28.4z"/>
+<text x="36.8" y="373" fill="#FFFFFF" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<text x="288.8" y="373" fill="#CCCCCC" font-weight="700" textLength="210" lengthAdjust="spacingAndGlyphs">tail -n 4 ~/.bash_history</text>
+<text x="20" y="396" fill="#CCCCCC" textLength="226.8" lengthAdjust="spacingAndGlyphs">git commit -m &quot;fix the fix&quot;</text>
+<text x="20" y="417" fill="#CCCCCC" textLength="168" lengthAdjust="spacingAndGlyphs">docker compose up -d</text>
+<text x="20" y="438" fill="#CCCCCC" textLength="546" lengthAdjust="spacingAndGlyphs">ollama run mistral &quot;is this AI or just a bunch of if statements?&quot;</text>
+<text x="20" y="459" fill="#CCCCCC" textLength="285.6" lengthAdjust="spacingAndGlyphs">git commit -m &quot;fix the fix, final&quot;</text>
+<path fill="#C386F1" d="M28.9 476a10 10 0 0 0 0 20z"/>
+<path fill="#FFFB38" d="M196.4 476H272l8.4 10-8.4 10H196.4z"/>
+<text x="213.2" y="491" fill="#193549" textLength="50.4" lengthAdjust="spacingAndGlyphs">main ≡</text>
+<path fill="#FF479C" d="M162.8 476H196.4l8.4 10-8.4 10H162.8z"/>
+<text x="179.6" y="491" fill="#FFFFFF" textLength="8.4" lengthAdjust="spacingAndGlyphs">~</text>
+<path fill="#C386F1" d="M28.4 476H162.8l8.4 10-8.4 10H28.4z"/>
+<text x="36.8" y="491" fill="#FFFFFF" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<text x="288.8" y="491" fill="#CCCCCC" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">jobs</text>
+<text x="20" y="514" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">[1]-</text>
+<text x="70.4" y="514" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">Running</text>
+<text x="272" y="514" fill="#CCCCCC" textLength="134.4" lengthAdjust="spacingAndGlyphs">./websolute.sh &amp;</text>
+<text x="20" y="535" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">[2]+</text>
+<text x="70.4" y="535" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">Running</text>
+<text x="272" y="535" fill="#CCCCCC" textLength="168" lengthAdjust="spacingAndGlyphs">./side-projects.sh &amp;</text>
+<path fill="#C386F1" d="M28.9 552a10 10 0 0 0 0 20z"/>
+<path fill="#FFFB38" d="M196.4 552H272l8.4 10-8.4 10H196.4z"/>
+<text x="213.2" y="567" fill="#193549" textLength="50.4" lengthAdjust="spacingAndGlyphs">main ≡</text>
+<path fill="#FF479C" d="M162.8 552H196.4l8.4 10-8.4 10H162.8z"/>
+<text x="179.6" y="567" fill="#FFFFFF" textLength="8.4" lengthAdjust="spacingAndGlyphs">~</text>
+<path fill="#C386F1" d="M28.4 552H162.8l8.4 10-8.4 10H28.4z"/>
+<text x="36.8" y="567" fill="#FFFFFF" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<text x="288.8" y="567" fill="#CCCCCC" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">exit</text>
+<text x="20" y="590" fill="#CCCCCC" textLength="193.2" lengthAdjust="spacingAndGlyphs">There are running jobs.</text>
+<path fill="#C386F1" d="M28.9 607a10 10 0 0 0 0 20z"/>
+<path fill="#FFFB38" d="M196.4 607H272l8.4 10-8.4 10H196.4z"/>
+<text x="213.2" y="622" fill="#193549" textLength="50.4" lengthAdjust="spacingAndGlyphs">main ≡</text>
+<path fill="#FF479C" d="M162.8 607H196.4l8.4 10-8.4 10H162.8z"/>
+<text x="179.6" y="622" fill="#FFFFFF" textLength="8.4" lengthAdjust="spacingAndGlyphs">~</text>
+<path fill="#C386F1" d="M28.4 607H162.8l8.4 10-8.4 10H28.4z"/>
+<text x="36.8" y="622" fill="#FFFFFF" textLength="117.6" lengthAdjust="spacingAndGlyphs">massimodipaolo</text>
+<path class="cursor" fill="#CCCCCC" d="M288.8 609h8.4v16h-8.4z"/>
+</svg>
